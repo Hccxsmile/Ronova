@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <GameDir>C:/path/to/Slay the Spire 2</GameDir>
+    <BaseLibDir>C:/path/to/BaseLib</BaseLibDir>
+  </PropertyGroup>
+</Project>

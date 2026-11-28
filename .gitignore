@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+**/.godot/
+artifacts/
+compatibility/api*/
+local.props
+*.dll
+*.pck

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net9.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><AssemblyName>Ronova</AssemblyName><NoWarn>MSB3270</NoWarn></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="sts2"><HintPath>../compatibility/api1071/sts2.dll</HintPath><Private>false</Private></Reference>
+    <EmbeddedResource Include="../artifacts/variants/1071/Ronova.Implementation.dll" LogicalName="Ronova.Api1071" />
+    <EmbeddedResource Include="../artifacts/variants/1110/Ronova.Implementation.dll" LogicalName="Ronova.Api1110" />
+    <EmbeddedResource Include="../artifacts/variants/1130/Ronova.Implementation.dll" LogicalName="Ronova.Api1130" />
+  </ItemGroup>
+</Project>

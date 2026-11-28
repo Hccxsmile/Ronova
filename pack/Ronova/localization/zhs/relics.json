@@ -1,0 +1,8 @@
+{
+  "RONOVA-DEFER_AUTHORITY.title": "缓死之权",
+  "RONOVA-DEFER_AUTHORITY.description": "战斗开始时，将1张[gold]延死敕令[/gold]加入手牌。\n敌人死亡时，将其一半磨损转移给磨损最高的存活敌人。",
+  "RONOVA-DEFER_AUTHORITY.flavor": "死亡可以延期，代价不能凭空消失。",
+  "RONOVA-DEFER_AUTHORITY_EDICT.title": "死执之权",
+  "RONOVA-DEFER_AUTHORITY_EDICT.description": "战斗开始时，将1张[gold]延死敕令[/gold]加入手牌。\n敌人死亡时，将其全部磨损转移给磨损最高的存活敌人。\n每击杀一个敌人，将1张带[gold]虚无[/gold]的[gold]再予死亡[/gold]加入手牌。",
+  "RONOVA-DEFER_AUTHORITY_EDICT.flavor": "死亡可以延期，代价不能凭空消失。"
+}

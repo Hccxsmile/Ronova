@@ -1,0 +1,8 @@
+{
+  "RONOVA-DEFER_AUTHORITY.title": "Deferred Authority",
+  "RONOVA-DEFER_AUTHORITY.description": "At combat start, add 1 [gold]Delay Edict[/gold] to your hand.\nWhen an enemy dies, transfer half its Wear to the living enemy with the most Wear.",
+  "RONOVA-DEFER_AUTHORITY.flavor": "Death may be delayed, but its cost cannot vanish.",
+  "RONOVA-DEFER_AUTHORITY_EDICT.title": "Authority of Death",
+  "RONOVA-DEFER_AUTHORITY_EDICT.description": "At combat start, add 1 [gold]Delay Edict[/gold] to your hand.\nWhen an enemy dies, transfer all its Wear to the living enemy with the most Wear.\nWhenever you kill an enemy, add 1 [gold]Grant Death Again[/gold] with [gold]Ethereal[/gold] to your hand.",
+  "RONOVA-DEFER_AUTHORITY_EDICT.flavor": "Death may be delayed, but its cost cannot vanish."
+}

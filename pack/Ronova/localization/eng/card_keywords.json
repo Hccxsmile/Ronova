@@ -1,0 +1,14 @@
+{
+  "RONOVA-WEAR.title": "Wear",
+  "RONOVA-WEAR.description": "Each stack makes the target deal 1% less damage and take 1% more damage.\\nThe base effect cap is 50%. Excess stacks remain. Wear does not decay.",
+  "RONOVA-TEMPORARY_DEATH.title": "Temporary Death",
+  "RONOVA-TEMPORARY_DEATH.description": "Bypasses Artifact. Cannot act or take damage. Triggered effects are paused. Block, intent and status durations are frozen.",
+  "RONOVA-DEATH_CONTRACT.title": "Death Contract",
+  "RONOVA-DEATH_CONTRACT.description": "Draw 1 card.\nIn hand at turn end: Lose 3 HP. Exhaust this card.",
+  "RONOVA-LIFE_CONTRACT.title": "Life Contract",
+  "RONOVA-LIFE_CONTRACT.description": "Heal 3 HP.",
+  "RONOVA-DEAD_DEBT.title": "Death Debt",
+  "RONOVA-DEAD_DEBT.description": "On return, take 10 damage per stack, then remove this effect.",
+  "RONOVA-LEFTOVER_TRANSFER.title": "Leftover Transfer",
+  "RONOVA-LEFTOVER_TRANSFER.description": "When an enemy dies, transfer half its Wear to the living enemy with the most Wear."
+}

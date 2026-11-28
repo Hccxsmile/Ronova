@@ -1,0 +1,8 @@
+{
+  "RONOVA-DEFER_AUTHORITY.title": "유예의 권능",
+  "RONOVA-DEFER_AUTHORITY.description": "전투 시작 시 [gold]지연의 칙령[/gold]1장을 손에 추가합니다.\n적이 죽으면 마모의 절반을 살아 있는 적 중 마모가 가장 높은 적에게 옮깁니다.",
+  "RONOVA-DEFER_AUTHORITY.flavor": "죽음은 미룰 수 있어도 대가는 사라지지 않는다.",
+  "RONOVA-DEFER_AUTHORITY_EDICT.title": "죽음의 집정권",
+  "RONOVA-DEFER_AUTHORITY_EDICT.description": "전투 시작 시 [gold]지연의 칙령[/gold] 1장을 손에 추가합니다.\n적이 죽으면 마모를 전부 살아 있는 적 중 마모가 가장 높은 적에게 옮깁니다.\n적을 처치할 때마다 [gold]휘발성[/gold]이 있는 [gold]다시 죽음을 내리다[/gold] 1장을 손에 추가합니다.",
+  "RONOVA-DEFER_AUTHORITY_EDICT.flavor": "죽음은 미룰 수 있어도 대가는 사라지지 않는다."
+}

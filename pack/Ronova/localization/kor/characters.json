@@ -1,0 +1,16 @@
+{
+  "RONOVA-RONOVA_CHARACTER.title": "로나바",
+  "RONOVA-RONOVA_CHARACTER.titleObject": "로나바",
+  "RONOVA-RONOVA_CHARACTER.description": "언젠가 그녀도 하늘에서 천사들과 노래하는 일에 싫증을 내고, 세상의 썩어가는 뼈를 끌어안기를 바라게 되었다.",
+  "RONOVA-RONOVA_CHARACTER.pronounObject": "그녀를",
+  "RONOVA-RONOVA_CHARACTER.pronounSubject": "그녀",
+  "RONOVA-RONOVA_CHARACTER.pronounPossessive": "그녀의 것",
+  "RONOVA-RONOVA_CHARACTER.possessiveAdjective": "그녀의",
+  "RONOVA-RONOVA_CHARACTER.aromaPrinciple": "모든 끝에는 돌아갈 곳이 있다.",
+  "RONOVA-RONOVA_CHARACTER.banter.alive.endTurnPing": "죽음은 아직 오지 않았다.",
+  "RONOVA-RONOVA_CHARACTER.banter.dead.endTurnPing": "아직 돌아올 때가 아니다.",
+  "RONOVA-RONOVA_CHARACTER.eventDeathPrevention": "아직 머물 수 있습니다.",
+  "RONOVA-RONOVA_CHARACTER.goldMonologue": "종말의 계약.",
+  "RONOVA-RONOVA_CHARACTER.cardsModifierTitle": "로나바 카드",
+  "RONOVA-RONOVA_CHARACTER.cardsModifierDescription": "로나바 카드가 보상과 상점에 등장합니다."
+}

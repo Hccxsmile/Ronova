@@ -1,0 +1,16 @@
+{
+  "RONOVA-RONOVA_CHARACTER.title": "ロノヴァ",
+  "RONOVA-RONOVA_CHARACTER.titleObject": "ロノヴァ",
+  "RONOVA-RONOVA_CHARACTER.description": "いつの日か、彼女も天上で天使たちと歌うことに飽き、人界の朽ちた骨を抱くことを望むようになった。",
+  "RONOVA-RONOVA_CHARACTER.pronounObject": "彼女を",
+  "RONOVA-RONOVA_CHARACTER.pronounSubject": "彼女",
+  "RONOVA-RONOVA_CHARACTER.pronounPossessive": "彼女のもの",
+  "RONOVA-RONOVA_CHARACTER.possessiveAdjective": "彼女の",
+  "RONOVA-RONOVA_CHARACTER.aromaPrinciple": "すべての終わりには帰る場所がある。",
+  "RONOVA-RONOVA_CHARACTER.banter.alive.endTurnPing": "死期はまだ訪れていない。",
+  "RONOVA-RONOVA_CHARACTER.banter.dead.endTurnPing": "帰還の時はまだ来ていない。",
+  "RONOVA-RONOVA_CHARACTER.eventDeathPrevention": "まだ留まることができる。",
+  "RONOVA-RONOVA_CHARACTER.goldMonologue": "終末の契約。",
+  "RONOVA-RONOVA_CHARACTER.cardsModifierTitle": "ロノヴァのカード",
+  "RONOVA-RONOVA_CHARACTER.cardsModifierDescription": "ロノヴァのカードが報酬やショップに出現する。"
+}

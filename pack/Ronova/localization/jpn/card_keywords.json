@@ -1,0 +1,14 @@
+{
+  "RONOVA-WEAR.title": "磨耗",
+  "RONOVA-WEAR.description": "1層につき、対象の与ダメージが1%減り、被ダメージが1%増える。\\n通常の効果上限は50%。超過した層は残り、磨耗は自然に減少しない。",
+  "RONOVA-TEMPORARY_DEATH.title": "仮死",
+  "RONOVA-TEMPORARY_DEATH.description": "アーティファクトを無視する。行動できず、ダメージを受けない。自身の誘発効果は停止する。ブロック、意図と状態の残り時間は停止する。",
+  "RONOVA-DEATH_CONTRACT.title": "死の契約",
+  "RONOVA-DEATH_CONTRACT.description": "1枚引く。\nターン終了時に手札にある：HP3を失い、このカードを廃棄。",
+  "RONOVA-LIFE_CONTRACT.title": "生の契約",
+  "RONOVA-LIFE_CONTRACT.description": "HPを3回復する。",
+  "RONOVA-DEAD_DEBT.title": "死債",
+  "RONOVA-DEAD_DEBT.description": "帰還時、スタックごとに10ダメージを受け、この効果を解除する。",
+  "RONOVA-LEFTOVER_TRANSFER.title": "残滓の移転",
+  "RONOVA-LEFTOVER_TRANSFER.description": "敵が死亡した時、磨耗の半分を、磨耗が最も高い生存中の敵に移す。"
+}

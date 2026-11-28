@@ -1,0 +1,16 @@
+{
+  "RONOVA-RONOVA_CHARACTER.title": "若娜瓦",
+  "RONOVA-RONOVA_CHARACTER.titleObject": "若娜瓦",
+  "RONOVA-RONOVA_CHARACTER.description": "「终有一日，她也会厌弃了\n在天上与众天使们的唱随之乐。\n而宁愿去搂抱，\n人间的朽骨。」",
+  "RONOVA-RONOVA_CHARACTER.pronounObject": "她",
+  "RONOVA-RONOVA_CHARACTER.pronounSubject": "她",
+  "RONOVA-RONOVA_CHARACTER.pronounPossessive": "她的",
+  "RONOVA-RONOVA_CHARACTER.possessiveAdjective": "她的",
+  "RONOVA-RONOVA_CHARACTER.aromaPrinciple": "终末皆有归处。",
+  "RONOVA-RONOVA_CHARACTER.banter.alive.endTurnPing": "死期尚未到来。",
+  "RONOVA-RONOVA_CHARACTER.banter.dead.endTurnPing": "归来之时未至。",
+  "RONOVA-RONOVA_CHARACTER.eventDeathPrevention": "此刻仍可停留。",
+  "RONOVA-RONOVA_CHARACTER.goldMonologue": "终末之约。",
+  "RONOVA-RONOVA_CHARACTER.cardsModifierTitle": "若娜瓦的卡牌",
+  "RONOVA-RONOVA_CHARACTER.cardsModifierDescription": "若娜瓦的卡牌加入奖励和商店。"
+}

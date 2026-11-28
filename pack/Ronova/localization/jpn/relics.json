@@ -1,0 +1,8 @@
+{
+  "RONOVA-DEFER_AUTHORITY.title": "延期の権能",
+  "RONOVA-DEFER_AUTHORITY.description": "戦闘開始時、[gold]延命の勅令[/gold]を1枚手札に加える。\n敵が死亡した時、磨耗の半分を、磨耗が最も高い生存中の敵に移す。",
+  "RONOVA-DEFER_AUTHORITY.flavor": "死は延期できても、その代償は消えない。",
+  "RONOVA-DEFER_AUTHORITY_EDICT.title": "死の執政権",
+  "RONOVA-DEFER_AUTHORITY_EDICT.description": "戦闘開始時、[gold]延命の勅令[/gold]1枚を手札に加える。\n敵が死亡した時、その摩耗をすべて、摩耗が最も多い生存中の敵に移す。\n敵を1体倒すたび、[gold]エセリアル[/gold]を持つ[gold]再び死を与える[/gold]1枚を手札に加える。",
+  "RONOVA-DEFER_AUTHORITY_EDICT.flavor": "死は延期できても、その代償は消えない。"
+}

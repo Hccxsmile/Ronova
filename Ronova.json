@@ -1,0 +1,17 @@
+{
+  "id": "Ronova",
+  "name": "若娜瓦 · 死之执政",
+  "author": "Ronova Mod",
+  "description": "若娜瓦角色：磨损、暂死、死契三条路线，特色卡牌与战斗/商店3D形象。",
+  "version": "0.13.101",
+  "min_game_version": "0.107.1",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.7"
+    }
+  ],
+  "affects_gameplay": true
+}

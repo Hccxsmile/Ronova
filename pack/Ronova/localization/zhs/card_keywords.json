@@ -1,0 +1,14 @@
+{
+  "RONOVA-WEAR.title": "磨损",
+  "RONOVA-WEAR.description": "每层使目标造成的伤害降低1%，受到的伤害提高1%。\\n基础效果上限为50%，超出的层数仍保留。磨损不会自然消退。",
+  "RONOVA-TEMPORARY_DEATH.title": "暂死",
+  "RONOVA-TEMPORARY_DEATH.description": "无视人工制品。无法行动、不受伤害，自身触发效果暂停。格挡、意图和状态持续时间冻结。",
+  "RONOVA-DEATH_CONTRACT.title": "死契",
+  "RONOVA-DEATH_CONTRACT.description": "抽1张牌。\n回合结束仍在手中：失去3点生命，消耗此牌。",
+  "RONOVA-LIFE_CONTRACT.title": "生契",
+  "RONOVA-LIFE_CONTRACT.description": "回复3点生命。",
+  "RONOVA-DEAD_DEBT.title": "死债",
+  "RONOVA-DEAD_DEBT.description": "归来时，每层受到10点伤害，然后移除此效果。",
+  "RONOVA-LEFTOVER_TRANSFER.title": "余朽转移",
+  "RONOVA-LEFTOVER_TRANSFER.description": "敌人死亡时，将其一半磨损转移给磨损最高的存活敌人。"
+}

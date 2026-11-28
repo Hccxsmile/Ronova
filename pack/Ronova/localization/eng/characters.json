@@ -1,0 +1,16 @@
+{
+  "RONOVA-RONOVA_CHARACTER.title": "Ronova",
+  "RONOVA-RONOVA_CHARACTER.titleObject": "Ronova",
+  "RONOVA-RONOVA_CHARACTER.description": "One day, she too would tire of singing with the angels in heaven and would rather embrace the decaying bones of the world below.",
+  "RONOVA-RONOVA_CHARACTER.pronounObject": "her",
+  "RONOVA-RONOVA_CHARACTER.pronounSubject": "she",
+  "RONOVA-RONOVA_CHARACTER.pronounPossessive": "hers",
+  "RONOVA-RONOVA_CHARACTER.possessiveAdjective": "her",
+  "RONOVA-RONOVA_CHARACTER.aromaPrinciple": "All endings find their place.",
+  "RONOVA-RONOVA_CHARACTER.banter.alive.endTurnPing": "Death has not yet come.",
+  "RONOVA-RONOVA_CHARACTER.banter.dead.endTurnPing": "Her return is not yet due.",
+  "RONOVA-RONOVA_CHARACTER.eventDeathPrevention": "There is still time.",
+  "RONOVA-RONOVA_CHARACTER.goldMonologue": "A final contract.",
+  "RONOVA-RONOVA_CHARACTER.cardsModifierTitle": "Ronova Cards",
+  "RONOVA-RONOVA_CHARACTER.cardsModifierDescription": "Ronova cards may appear in rewards and shops."
+}

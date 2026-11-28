@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../local.props" />
+  <PropertyGroup><TargetFramework>net9.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><AssemblyName>Ronova.Implementation</AssemblyName><NoWarn>MSB3270</NoWarn><GameApiDir Condition="'$(GameApiDir)' == ''">$(GameDir)/data_sts2_windows_x86_64</GameApiDir><DefineConstants Condition="'$(CompatTarget)' == '1071'">$(DefineConstants);STS2_API1071</DefineConstants></PropertyGroup>
+  <PropertyGroup Condition="'$(CompatTarget)' == '1130'"><DefineConstants>$(DefineConstants);STS2_API1130</DefineConstants></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="sts2"><HintPath>$(GameApiDir)/sts2.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="GodotSharp"><HintPath>$(GameApiDir)/GodotSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(GameApiDir)/0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BaseLib"><HintPath>$(BaseLibDir)/BaseLib.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
