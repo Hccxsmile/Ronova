@@ -96,12 +96,26 @@ public static class MechanicPatches
     private static class Invulnerable {static void Prefix(Creature __instance,ref decimal amount){if(DeathMechanics.SleepDamageBlocked(__instance))amount=0;}}
     [HarmonyPatch(typeof(Creature),nameof(Creature.DamageBlockInternal))]
     private static class PreserveBlock {static void Prefix(Creature __instance,ref decimal amount){if(DeathMechanics.SleepDamageBlocked(__instance))amount=0;}}
+#if STS2_API1140
+    [HarmonyPatch(typeof(CreatureCmd),nameof(CreatureCmd.GetDamageResultsPreview))]
+    private static class DamagePreview
+    {
+        [ThreadStatic] internal static int Depth;
+        static void Prefix()=>Depth++;
+        static void Finalizer()=>Depth--;
+    }
+#endif
     [HarmonyPatch(typeof(Hook),nameof(Hook.ModifyHpLost))]
     private static class DeferLoss
     {
         [HarmonyPriority(Priority.Last)]
         static void Postfix(Creature target,Creature? dealer,ValueProp props,HpLossHookPhase phases,ref decimal __result)
         {
+#if STS2_API1140
+            // The new native preview runs HP-loss hooks. Aiming must not create
+            // deferred debt or spend the one-shot protection before the hit.
+            if(DamagePreview.Depth>0)return;
+#endif
             if(!phases.HasFlag(HpLossHookPhase.AfterOsty)||__result<=0||target.Player is not {} p)return;
             var state=DeathMechanics.Player(p);
             var final=FinalMechanics.State(p);

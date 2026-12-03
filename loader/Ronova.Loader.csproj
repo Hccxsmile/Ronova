@@ -5,5 +5,6 @@
     <EmbeddedResource Include="../artifacts/variants/1071/Ronova.Implementation.dll" LogicalName="Ronova.Api1071" />
     <EmbeddedResource Include="../artifacts/variants/1110/Ronova.Implementation.dll" LogicalName="Ronova.Api1110" />
     <EmbeddedResource Include="../artifacts/variants/1130/Ronova.Implementation.dll" LogicalName="Ronova.Api1130" />
+    <EmbeddedResource Include="../artifacts/variants/1140/Ronova.Implementation.dll" LogicalName="Ronova.Api1140" />
   </ItemGroup>
 </Project>

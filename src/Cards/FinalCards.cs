@@ -38,6 +38,7 @@ public sealed class FuneralScar() : FinalCard(1,CardType.Attack,CardRarity.Commo
 public sealed class SilenceRitual() : FinalCard(1,CardType.Skill,CardRarity.Uncommon,TargetType.AnyEnemy,"死寂仪式","抽{Cards:diff()}张牌。\n目标[gold]磨损[/gold]至少10层：\n消耗10层，获得{Energy:diff()}点能量。")
 {
     protected override IEnumerable<DynamicVar> CanonicalVars=>[new CardsVar(2),new DynamicVar("Energy",1)];
+    protected override bool ShouldGlowGoldInternal=>RonovaCardGlow.WearTargetAvailable(this,10);
     protected override async Task OnPlay(PlayerChoiceContext ctx,CardPlay play)
     {
         await CardPileCmd.Draw(ctx,V("Cards"),Owner);
@@ -54,6 +55,7 @@ public sealed class SoulReturns() : FinalCard(2,CardType.Skill,CardRarity.Uncomm
 {
     protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> ExtraHoverTips=>base.ExtraHoverTips.Concat([MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromPower<ReturnProtectionPower>()]);
     protected override IEnumerable<DynamicVar> CanonicalVars=>[new DamageVar(50,ValueProp.Unpowered)];
+    protected override bool ShouldGlowGoldInternal=>RonovaCardGlow.ReturnProtectedTargetAvailable(this);
 
     protected override async Task OnPlay(PlayerChoiceContext ctx,CardPlay play){if(play.Target is {} target&&DeathMechanics.ReturnProtected(target))await GameApi.Damage(ctx,target,V("Damage"),ValueProp.Unpowered,Owner.Creature,this,null);}
     protected override void OnUpgrade()=>AddKeyword(CardKeyword.Retain);
@@ -78,6 +80,7 @@ public sealed class Reborn() : FinalCard(2,CardType.Power,CardRarity.Rare,Target
 public sealed class AdvanceEdge() : FinalCard(2,CardType.Attack,CardRarity.Rare,TargetType.AnyEnemy,"销契裁决","造成{Damage:diff()}点伤害。\n本回合每消耗1张[gold]死契[/gold]：追加1次攻击。{HasExtraHits:cond:\n当前追加：[green]{ExtraHits}[/green]次攻击。|}")
 {
     protected override IEnumerable<DynamicVar> CanonicalVars=>[new DamageVar(14,ValueProp.Move),new AdditionalAttackPreviewVar()];
+    protected override bool ShouldGlowGoldInternal=>RonovaCardGlow.ContractsExhaustedThisTurn(this);
     protected override void AddExtraArgsToDescription(LocString description){base.AddExtraArgsToDescription(description);description.Add("HasExtraHits",((AdditionalAttackPreviewVar)DynamicVars["RepeatPreview"]).Count(this)>0);description.Add("ExtraHits",((AdditionalAttackPreviewVar)DynamicVars["RepeatPreview"]).Count(this));}
     protected override async Task OnPlay(PlayerChoiceContext ctx,CardPlay play){int repeats=FinalMechanics.State(Owner).ContractsExhaustedThisTurn;for(int i=0;i<=repeats&&play.Target!.IsAlive;i++)await Hit(ctx,play);}
     protected override void OnUpgrade()=>Up("Damage",4);
@@ -343,6 +346,7 @@ public sealed class DeathPostponed() : FinalCard(1,CardType.Attack,CardRarity.Un
 {
     public override IEnumerable<CardKeyword> CanonicalKeywords=>base.CanonicalKeywords.Concat([CardKeyword.Exhaust]);
     protected override IEnumerable<DynamicVar> CanonicalVars=>[new DamageVar(10,ValueProp.Move)];
+    protected override bool ShouldGlowGoldInternal=>RonovaCardGlow.SleepByWearAvailable(this,15);
     protected override async Task OnPlay(PlayerChoiceContext ctx,CardPlay play){await Hit(ctx,play);var t=play.Target!;if(t.IsAlive&&DeathMechanics.CanApplySleep(t,this)&&DeathMechanics.Wear(t)>=15&&await DeathMechanics.ConsumeExactWear(ctx,t,15,this))await DeathMechanics.Sleep(ctx,t,this);}
     protected override void OnUpgrade()=>Up("Damage",4);
 }

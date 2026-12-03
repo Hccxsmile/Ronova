@@ -193,6 +193,7 @@ public sealed class BeyondPlanning() : ExpansionCard(1,CardType.Skill,CardRarity
 public sealed class ReturnPunishment() : ExpansionCard(1,CardType.Attack,CardRarity.Uncommon,TargetType.AnyEnemy,"返魂追斩","造成{Damage:diff()}点伤害。\n目标本回合从[red]暂死[/red]归来过：改为攻击3次。")
 {
     protected override IEnumerable<DynamicVar> CanonicalVars=>[new DamageVar(12,ValueProp.Move)];
+    protected override bool ShouldGlowGoldInternal=>RonovaCardGlow.ReturnedTargetAvailable(this);
     protected override Task OnPlay(PlayerChoiceContext ctx,CardPlay play)=>DamageCmd.Attack(V("Damage")).FromRonovaCard(this,play).Targeting(play.Target!).WithHitCount(BalanceRevision.ReturnedThisTurn(play.Target!,Owner)?3:1).Execute(ctx);
     protected override void OnUpgrade()=>AddKeyword(CardKeyword.Retain);
 }

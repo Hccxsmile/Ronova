@@ -190,6 +190,7 @@ public sealed class ReturnMoment() : V0Card(1,CardType.Skill,CardRarity.Uncommon
 {
     public override IEnumerable<CardKeyword> CanonicalKeywords=>base.CanonicalKeywords.Concat([CardKeyword.Exhaust]);
     protected override bool IsPlayable=>!IsMutable||Owner?.Creature.CombatState==null||FinalMechanics.HasEnemyReturnedThisTurn(Owner);
+    protected override bool ShouldGlowGoldInternal=>RonovaCardGlow.EnemyReturnedThisTurn(this);
     protected override IEnumerable<DynamicVar> CanonicalVars=>[new CardsVar(2)];
     protected override async Task OnPlay(PlayerChoiceContext ctx,CardPlay play){if(!FinalMechanics.HasEnemyReturnedThisTurn(Owner))return;await PlayerCmd.GainEnergy(3,Owner);await CardPileCmd.Draw(ctx,V("Cards"),Owner);}
     protected override void OnUpgrade()=>AddKeyword(CardKeyword.Retain);

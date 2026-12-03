@@ -4,10 +4,10 @@
 
 ## 兼容实现与加载器
 
-为 0.107.1、0.111.0 和 0.113.0 三组版本准备各自的本地引用。加载器的项目文件将读取 `compatibility/api1071/sts2.dll` 作为引用，并嵌入三组实现。以下 PowerShell 示例假设各版本的游戏 DLL 和 BaseLib.dll 已由你放进对应的引用目录。
+为 0.107.1、0.111.0、0.113.0 和 0.114.0 四组版本准备各自的本地引用。加载器的项目文件将读取 `compatibility/api1071/sts2.dll` 作为引用，并嵌入四组实现。以下 PowerShell 示例假设各版本的游戏 DLL 和 BaseLib.dll 已由你放进对应的引用目录。
 
 ```powershell
-foreach ($target in '1071', '1110', '1130') {
+foreach ($target in '1071', '1110', '1130', '1140') {
   $api = (Resolve-Path "compatibility/api$target").Path
   dotnet build src/Ronova.csproj -c Release --no-incremental "-p:CompatTarget=$target" "-p:GameApiDir=$api" "-p:BaseLibDir=$api"
   if ($LASTEXITCODE -ne 0) { throw "Build failed for $target" }

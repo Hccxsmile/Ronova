@@ -290,7 +290,20 @@ public static class DeathMechanics
         int loss=amount;
         if(blockable)loss-=(int)p.Creature.DamageBlockInternal(amount,ValueProp.Unpowered);
         if(blockable)loss=(int)FinalMechanics.ProtectDamage(p,loss);
-        var result=p.Creature.LoseHpInternal(loss,ValueProp.Unblockable|ValueProp.Unpowered);
+        const ValueProp props=ValueProp.Unblockable|ValueProp.Unpowered;
+#if STS2_API1140
+        var hpLoss=p.Creature.LoseHpInternal(loss);
+        var result=new DamageResult(p.Creature,props)
+        {
+            UnblockedDamage=hpLoss.hpLost,
+            WasTargetKilled=hpLoss.killed,
+            OverkillDamage=hpLoss.overkillAmount,
+            IntendedHpLoss=loss,
+            OriginalTarget=p.Creature
+        };
+#else
+        var result=p.Creature.LoseHpInternal(loss,props);
+#endif
         if(amount>loss)RonovaPresentation.Emit("block",p.Creature);
         if(result.UnblockedDamage>0)
         {

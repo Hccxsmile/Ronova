@@ -29,6 +29,7 @@ public sealed class ContractSever() : V0Card(0,CardType.Skill,CardRarity.Common,
 public sealed class GraveBlade() : V0Card(1,CardType.Attack,CardRarity.Common,TargetType.AnyEnemy,"葬刃","造成{Damage:diff()}点伤害。\n本回合消耗过牌：再造成{Extra:diff()}点伤害。")
 {
     protected override IEnumerable<DynamicVar> CanonicalVars=>[new DamageVar(9,ValueProp.Move),new DynamicVar("Extra",5)];
+    protected override bool ShouldGlowGoldInternal=>RonovaCardGlow.ExhaustedThisTurn(this);
     protected override async Task OnPlay(PlayerChoiceContext ctx,CardPlay play)
     {
         bool consumed=FinalMechanics.State(Owner).ConsumedThisTurn>0;
@@ -43,6 +44,7 @@ public sealed class DeadCurtain() : V0Card(1,CardType.Skill,CardRarity.Common,Ta
 {
     public override bool GainsBlock=>true;
     protected override IEnumerable<DynamicVar> CanonicalVars=>[new BlockVar(8,ValueProp.Move),new DynamicVar("Extra",4)];
+    protected override bool ShouldGlowGoldInternal=>RonovaCardGlow.ExhaustedThisTurn(this);
     protected override async Task OnPlay(PlayerChoiceContext ctx,CardPlay play)
     {
         bool consumed=FinalMechanics.State(Owner).ConsumedThisTurn>0;
