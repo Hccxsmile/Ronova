@@ -37,6 +37,7 @@ public static class CombatRules
     {if(used||!attack||hpLost<=0||StoredWear(wear)<30)return false;used=true;return true;}
     public static int CappedContracts(int count)=>Math.Clamp(count,0,3);
     public static int SavedEnergy(int energy,int maximum)=>Math.Clamp(energy,0,maximum);
+    public static int CapFixedLoss(int amount,bool intangible)=>intangible?Math.Min(amount,1):amount;
     public static decimal SurviveDamage(int hp,decimal damage)=>Math.Min(damage,Math.Max(0,hp-1));
 }
 public sealed class NextAttackLedger<T> where T:notnull

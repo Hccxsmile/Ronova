@@ -4,6 +4,7 @@ using MegaCrit.Sts2.Core.Hooks;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Localization;
+using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Nodes;
 using MegaCrit.Sts2.Core.Nodes.GodotExtensions;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
@@ -287,8 +288,11 @@ public static class DeathMechanics
     private static async Task FixedLossCore(PlayerChoiceContext ctx,Player p,int amount,bool blockable,bool showNativeDamageVfx)
     {
         if(amount<=0||!p.Creature.IsAlive||!CombatManager.Instance.IsInProgress||CombatManager.Instance.IsEnding)return;
-        int loss=amount;
-        if(blockable)loss-=(int)p.Creature.DamageBlockInternal(amount,ValueProp.Unpowered);
+        // Intangible caps blockable damage before Block and direct HP loss at payment time.
+        // Deferred debt already includes the original hit's modifiers.
+        int incoming=CombatRules.CapFixedLoss(amount,p.Creature.GetPower<IntangiblePower>() is { Amount: > 0 });
+        int loss=incoming;
+        if(blockable)loss-=(int)p.Creature.DamageBlockInternal(incoming,ValueProp.Unpowered);
         if(blockable)loss=(int)FinalMechanics.ProtectDamage(p,loss);
         const ValueProp props=ValueProp.Unblockable|ValueProp.Unpowered;
 #if STS2_API1140
@@ -304,7 +308,7 @@ public static class DeathMechanics
 #else
         var result=p.Creature.LoseHpInternal(loss,props);
 #endif
-        if(amount>loss)RonovaPresentation.Emit("block",p.Creature);
+        if(incoming>loss)RonovaPresentation.Emit("block",p.Creature);
         if(result.UnblockedDamage>0)
         {
             if(showNativeDamageVfx)

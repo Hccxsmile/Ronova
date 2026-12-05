@@ -47,6 +47,14 @@ foreach(bool upgraded in new[]{false,true})Check(CombatRules.DeclarationCost(upg
 var debt=new DeferredLoss();debt.Record(30,1);Check(debt.Take(1)==0&&debt.Amount==30,"Not due on casting turn");Check(debt.Take(2)==30&&debt.Take(2)==0,"Next turn settlement exactly once");
 debt=new();int block=10;foreach(int hit in Enumerable.Repeat(6,5)){int used=Math.Min(block,hit);block-=used;debt.Record(hit-used,1);}Check(debt.Amount==20&&block==0,"6x5 vs 10 block captures every unblocked hit");
 Check(Math.Max(0,debt.Take(2)-12)==8,"Next-turn block absorbs fixed debt");
+foreach(var (recordedLoss,intangibleAtSettlement,expected) in new[]{(9,false,9),(1,false,1),(9,true,1),(1,true,1)})
+{
+    debt.Record(recordedLoss,2);
+    Check(CombatRules.CapFixedLoss(debt.Take(3),intangibleAtSettlement)==expected,
+        $"Deferred loss {recordedLoss} with Intangible at settlement={intangibleAtSettlement}");
+    Check(CombatRules.CapFixedLoss(debt.Take(3),intangibleAtSettlement)==0,"Settled debt is not charged again");
+}
+Check(CombatRules.CapFixedLoss(3,true)==1&&CombatRules.CapFixedLoss(3,false)==3,"Intangible caps direct fixed HP loss");
 debt.Record(30,1);debt.Clear();Check(debt.Take(2)==0,"Combat victory cancels pending debt");
 Console.WriteLine($"{checks} checks passed.");
 foreach(var (wear,expected) in new[]{(9,0),(10,1),(29,2),(50,5)})

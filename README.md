@@ -2,7 +2,7 @@
 
 《杀戮尖塔 2》的非官方角色模组，灵感来自《原神》的若娜瓦。角色拥有 80 张奖励卡，以及专属初始牌、遗物和两张先古特殊牌。完整版含战斗、商店和营火等场景的 3D 角色表现，支持简体中文、英文、日文和韩文。
 
-**当前工坊版本为 0.13.104。** [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3815059136)
+**当前工坊版本为 0.13.105。** [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3815059136)
 
 ## 安装
 
