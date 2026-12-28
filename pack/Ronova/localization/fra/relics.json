@@ -1,0 +1,9 @@
+{
+  "SEA_GLASS.RONOVA-RONOVA_CHARACTER.title": "Verre de mer",
+  "RONOVA-DEFER_AUTHORITY.title": "Pouvoir du sursis",
+  "RONOVA-DEFER_AUTHORITY.description": "Au début du combat, ajoutez 1 [gold]Édit de sursis[/gold] à votre main.\nÀ la mort d’un ennemi, la moitié de son Usure passe à l’ennemi vivant qui en a le plus.",
+  "RONOVA-DEFER_AUTHORITY.flavor": "La mort peut attendre, mais il faudra toujours en payer le prix.",
+  "RONOVA-DEFER_AUTHORITY_EDICT.title": "Pouvoir de la mort",
+  "RONOVA-DEFER_AUTHORITY_EDICT.description": "Au début du combat, ajoutez 1 [gold]Édit de sursis[/gold] à votre main.\nÀ la mort d’un ennemi, toute son Usure passe à l’ennemi vivant qui en a le plus.\nPour chaque ennemi tué de votre main, ajoutez 1 [gold]Mourir à nouveau[/gold] avec [gold]Éthéré[/gold] à votre main.",
+  "RONOVA-DEFER_AUTHORITY_EDICT.flavor": "La mort peut attendre, mais il faudra toujours en payer le prix."
+}

@@ -1,0 +1,17 @@
+{
+  "RONOVA-RONOVA_CHARACTER.title": "Ронова",
+  "RONOVA-RONOVA_CHARACTER.shortTitle": "Ронова",
+  "RONOVA-RONOVA_CHARACTER.titleObject": "Ронова",
+  "RONOVA-RONOVA_CHARACTER.description": "Однажды и ей наскучит петь с ангелами в небесах. Тогда она предпочтёт обнять истлевшие кости земного мира.",
+  "RONOVA-RONOVA_CHARACTER.pronounObject": "ее",
+  "RONOVA-RONOVA_CHARACTER.pronounSubject": "она",
+  "RONOVA-RONOVA_CHARACTER.pronounPossessive": "ее",
+  "RONOVA-RONOVA_CHARACTER.possessiveAdjective": "ее",
+  "RONOVA-RONOVA_CHARACTER.aromaPrinciple": "У каждого конца своё место.",
+  "RONOVA-RONOVA_CHARACTER.banter.alive.endTurnPing": "Смерть ещё не пришла.",
+  "RONOVA-RONOVA_CHARACTER.banter.dead.endTurnPing": "Ей ещё рано возвращаться.",
+  "RONOVA-RONOVA_CHARACTER.eventDeathPrevention": "Время ещё есть.",
+  "RONOVA-RONOVA_CHARACTER.goldMonologue": "Последний договор.",
+  "RONOVA-RONOVA_CHARACTER.cardsModifierTitle": "Карты Роновы",
+  "RONOVA-RONOVA_CHARACTER.cardsModifierDescription": "Карты Роновы могут появляться в наградах и магазинах."
+}

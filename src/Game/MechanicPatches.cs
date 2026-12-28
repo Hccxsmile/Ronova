@@ -97,12 +97,65 @@ public static class MechanicPatches
     [HarmonyPatch(typeof(Creature),nameof(Creature.DamageBlockInternal))]
     private static class PreserveBlock {static void Prefix(Creature __instance,ref decimal amount){if(DeathMechanics.SleepDamageBlocked(__instance))amount=0;}}
 #if STS2_API1140
+    private enum DeferredSettlementKind { Delay, Protect }
+    private readonly record struct DeferredSettlement(Player Player,DeferredSettlementKind Kind,decimal Amount,bool ConsumeNextHit);
+    private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<DamageResult,List<DeferredSettlement>> pendingDamageSettlements=new();
+
     [HarmonyPatch(typeof(CreatureCmd),nameof(CreatureCmd.GetDamageResultsPreview))]
     private static class DamagePreview
     {
         [ThreadStatic] internal static int Depth;
         static void Prefix()=>Depth++;
         static void Finalizer()=>Depth--;
+    }
+    // v0.115.0 calls CreatureCmd.GetDamageResults twice per real hit (once before
+    // BeforeDamageReceived for VFX, then again for actual settlement). Keep
+    // ModifyHpLost pure during GetDamageResults and commit side effects once in
+    // ApplyDamageResults for the surviving DamageResults instance.
+    [HarmonyPatch(typeof(CreatureCmd),"GetDamageResults")]
+    private static class DamageCompute
+    {
+        [ThreadStatic] private static Stack<List<DeferredSettlement>?>? frames;
+        internal static bool Active=>frames is { Count: > 0 };
+        internal static void Record(DeferredSettlement settlement)
+        {
+            if(frames is not { Count: > 0 })return;
+            var list=frames.Pop()??[];
+            list.Add(settlement);
+            frames.Push(list);
+        }
+        static void Prefix()=>(frames??=new()).Push(null);
+        static void Postfix(DamageResults __result)
+        {
+            if(frames is not { Count: > 0 }||DamagePreview.Depth>0)return;
+            var list=frames.Peek();
+            if(list is not { Count: > 0 })return;
+            var key=__result.original??__result.unblockedRedirect??__result.preBlockRedirect??__result.blockRedirect;
+            if(key!=null)pendingDamageSettlements.AddOrUpdate(key,list);
+        }
+        static void Finalizer()
+        {
+            if(frames is { Count: > 0 })frames.Pop();
+        }
+    }
+    [HarmonyPatch(typeof(CreatureCmd),"ApplyDamageResults")]
+    private static class DamageCommit
+    {
+        static void Prefix(DamageResults results)
+        {
+            var key=results.original??results.unblockedRedirect??results.preBlockRedirect??results.blockRedirect;
+            if(key==null||!pendingDamageSettlements.TryGetValue(key,out var list))return;
+            pendingDamageSettlements.Remove(key);
+            foreach(var item in list)
+            {
+                if(item.Kind==DeferredSettlementKind.Delay)
+                {
+                    if(item.ConsumeNextHit)FinalMechanics.State(item.Player).DelayNextHit=false;
+                    FinalMechanics.Delay(item.Player,item.Amount);
+                }
+                else FinalMechanics.CommitProtection(item.Player);
+            }
+        }
     }
 #endif
     [HarmonyPatch(typeof(Hook),nameof(Hook.ModifyHpLost))]
@@ -119,6 +172,23 @@ public static class MechanicPatches
             if(!phases.HasFlag(HpLossHookPhase.AfterOsty)||__result<=0||target.Player is not {} p)return;
             var state=DeathMechanics.Player(p);
             var final=FinalMechanics.State(p);
+#if STS2_API1140
+            if(DamageCompute.Active)
+            {
+                if(props.IsPoweredAttack()&&dealer!=null&&(state.ActiveDeferredEnemies.Contains(dealer)||final.DelayNextHit))
+                {
+                    DamageCompute.Record(new(p,DeferredSettlementKind.Delay,__result,!state.ActiveDeferredEnemies.Contains(dealer)));
+                    __result=0;
+                    return;
+                }
+                if(FinalMechanics.CanProtectDamage(p,__result))
+                {
+                    DamageCompute.Record(new(p,DeferredSettlementKind.Protect,0m,false));
+                    __result=CombatRules.SurviveDamage(p.Creature.CurrentHp,__result);
+                }
+                return;
+            }
+#endif
             if(props.IsPoweredAttack()&&dealer!=null&&(state.ActiveDeferredEnemies.Contains(dealer)||final.DelayNextHit))
             {if(!state.ActiveDeferredEnemies.Contains(dealer))final.DelayNextHit=false;FinalMechanics.Delay(p,__result);__result=0;return;}
             __result=FinalMechanics.ProtectDamage(p,__result);

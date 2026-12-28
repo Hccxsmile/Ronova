@@ -1,0 +1,14 @@
+{
+  "RONOVA-WEAR.title": "Desgaste",
+  "RONOVA-WEAR.description": "Cada carga reduce un 1% el daño que inflige el objetivo y aumenta un 1% el que recibe.\\nEl límite base del efecto es del 50%. Se conservan las cargas sobrantes. El Desgaste no disminuye.",
+  "RONOVA-TEMPORARY_DEATH.title": "Muerte temporal",
+  "RONOVA-TEMPORARY_DEATH.description": "Ignora Artefacto. El objetivo no actúa ni recibe daño. Se pausan los efectos activados y se congelan el Bloqueo, la intención y la duración de los estados.",
+  "RONOVA-DEATH_CONTRACT.title": "Pacto de muerte",
+  "RONOVA-DEATH_CONTRACT.description": "Roba 1 carta.\nSi sigue en tu mano al final del turno, pierde 3 PV. Agota esta carta.",
+  "RONOVA-LIFE_CONTRACT.title": "Pacto de vida",
+  "RONOVA-LIFE_CONTRACT.description": "Recupera 3 PV.",
+  "RONOVA-DEAD_DEBT.title": "Deuda mortal",
+  "RONOVA-DEAD_DEBT.description": "Al volver, recibe 10 de daño por carga y elimina este efecto.",
+  "RONOVA-LEFTOVER_TRANSFER.title": "Legado del desgaste",
+  "RONOVA-LEFTOVER_TRANSFER.description": "Al morir un enemigo, la mitad de su Desgaste pasa al enemigo vivo con más Desgaste."
+}

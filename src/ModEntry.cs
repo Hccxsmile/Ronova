@@ -9,7 +9,7 @@ public static class ModEntry
         MechanicPatches.Install(new HarmonyLib.Harmony("Ronova.V0.DeathMechanics"));
         RonovaRuleHooks.Install();
         GoldenglowCompatibility.Install(new HarmonyLib.Harmony("Ronova.Compatibility.Goldenglow"));
-        Log.Info("Ronova 0.13.104: localized Dread character name and Sea Glass title; supports 1071/1110/1130/1140 APIs.");
+        Log.Info("Ronova 0.13.108: 8 languages, 9 locales; supports 1071/1110/1130/1140/1150 APIs.");
     }
 }
 

@@ -2,7 +2,7 @@
 
 《杀戮尖塔 2》的非官方角色模组，灵感来自《原神》的若娜瓦。角色拥有 80 张奖励卡，以及专属初始牌、遗物和两张先古特殊牌。完整版含战斗、商店和营火等场景的 3D 角色表现，支持简体中文、英文、日文和韩文。
 
-**当前工坊版本为 0.13.105。** [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3815059136)
+**当前工坊版本为 0.13.108。** [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3815059136)
 
 ## 安装
 
@@ -20,7 +20,7 @@ Windows 版范围为 v0.107.1、v0.111.0 及测试版 v0.113.0、v0.114.0。常�
 
 ## 源码
 
-本仓库公开 C# 战斗与卡牌实现、多版本加载器、离线规则测试、模组清单和四语文本。完整可玩版本从 Steam 工坊安装。构建主要代码所需的游戏接口和 BaseLib 由开发者在本地提供。[构建说明](BUILDING.md)
+本仓库公开 C# 战斗与卡牌实现、多版本加载器、离线规则测试、模组清单和八语文本（简中、英语、日语、韩语、俄语、西班牙语、德语、法语，西语含西班牙和拉美两个选项）。完整可玩版本可从 Steam 工坊或 [GitHub Releases](https://github.com/Hccxsmile/Ronova/releases/latest) 安装。构建主要代码所需的游戏接口和 BaseLib 由开发者在本地提供。[构建说明](BUILDING.md)
 
 ## 反馈与署名
 

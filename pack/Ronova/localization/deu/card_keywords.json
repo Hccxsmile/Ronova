@@ -1,0 +1,14 @@
+{
+  "RONOVA-WEAR.title": "Verschleiß",
+  "RONOVA-WEAR.description": "Pro Stapel verursacht das Ziel 1 % weniger Schaden und erleidet 1 % mehr.\\nGrundlimit der Wirkung: 50 %. Überschüssige Stapel bleiben. Verschleiß klingt nicht ab.",
+  "RONOVA-TEMPORARY_DEATH.title": "Zeitweiliger Tod",
+  "RONOVA-TEMPORARY_DEATH.description": "Umgeht Artefakt. Das Ziel kann weder handeln noch Schaden erleiden. Auslöser pausieren. Block, Absicht und Effektdauer bleiben unverändert.",
+  "RONOVA-DEATH_CONTRACT.title": "Todespakt",
+  "RONOVA-DEATH_CONTRACT.description": "Ziehe 1 Karte.\nAm Zugende auf der Hand: Verliere 3 TP. Erschöpfe diese Karte.",
+  "RONOVA-LIFE_CONTRACT.title": "Lebenspakt",
+  "RONOVA-LIFE_CONTRACT.description": "Heile 3 TP.",
+  "RONOVA-DEAD_DEBT.title": "Todesschuld",
+  "RONOVA-DEAD_DEBT.description": "Erleide bei Rückkehr 10 Schaden pro Stapel und entferne diesen Effekt.",
+  "RONOVA-LEFTOVER_TRANSFER.title": "Vermächtnis des Verfalls",
+  "RONOVA-LEFTOVER_TRANSFER.description": "Stirbt ein Gegner, geht die Hälfte seines Verschleißes an den lebenden Gegner mit dem höchsten Verschleiß."
+}

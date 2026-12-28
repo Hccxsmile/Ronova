@@ -1,0 +1,14 @@
+{
+  "RONOVA-WEAR.title": "Износ",
+  "RONOVA-WEAR.description": "Каждый заряд снижает наносимый целью урон на 1% и повышает получаемый на 1%.\\nБазовый предел эффекта — 50%. Лишние заряды сохраняются. Износ не спадает.",
+  "RONOVA-TEMPORARY_DEATH.title": "Временная смерть",
+  "RONOVA-TEMPORARY_DEATH.description": "Обходит артефакт. Цель не действует и не получает урон. Эффекты не срабатывают. Защита, намерение и сроки эффектов заморожены.",
+  "RONOVA-DEATH_CONTRACT.title": "Смертный договор",
+  "RONOVA-DEATH_CONTRACT.description": "Доберите 1 карту.\nВ руке в конце хода: потеряйте 3 ОЗ. Сожгите эту карту.",
+  "RONOVA-LIFE_CONTRACT.title": "Договор жизни",
+  "RONOVA-LIFE_CONTRACT.description": "Восстановите 3 ОЗ.",
+  "RONOVA-DEAD_DEBT.title": "Смертный долг",
+  "RONOVA-DEAD_DEBT.description": "При возвращении получите 10 урона за заряд и снимите этот эффект.",
+  "RONOVA-LEFTOVER_TRANSFER.title": "Наследие тлена",
+  "RONOVA-LEFTOVER_TRANSFER.description": "Когда враг умирает, половина его износа переходит к живому врагу с наибольшим износом."
+}

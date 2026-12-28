@@ -1,0 +1,17 @@
+{
+  "RONOVA-RONOVA_CHARACTER.title": "Ronova",
+  "RONOVA-RONOVA_CHARACTER.shortTitle": "Ronova",
+  "RONOVA-RONOVA_CHARACTER.titleObject": "Ronova",
+  "RONOVA-RONOVA_CHARACTER.description": "Un jour, elle aussi se lassera de chanter avec les anges du ciel et préférera étreindre les ossements du monde d’en bas.",
+  "RONOVA-RONOVA_CHARACTER.pronounObject": "elle",
+  "RONOVA-RONOVA_CHARACTER.pronounSubject": "elle",
+  "RONOVA-RONOVA_CHARACTER.pronounPossessive": "le sien/la sienne/les siens/les siennes",
+  "RONOVA-RONOVA_CHARACTER.possessiveAdjective": "son/sa/ses",
+  "RONOVA-RONOVA_CHARACTER.aromaPrinciple": "Chaque fin trouve sa place.",
+  "RONOVA-RONOVA_CHARACTER.banter.alive.endTurnPing": "La mort n’est pas encore venue.",
+  "RONOVA-RONOVA_CHARACTER.banter.dead.endTurnPing": "Son heure de revenir n’a pas sonné.",
+  "RONOVA-RONOVA_CHARACTER.eventDeathPrevention": "Il reste du temps.",
+  "RONOVA-RONOVA_CHARACTER.goldMonologue": "Un dernier pacte.",
+  "RONOVA-RONOVA_CHARACTER.cardsModifierTitle": "Cartes de Ronova",
+  "RONOVA-RONOVA_CHARACTER.cardsModifierDescription": "Les cartes de Ronova peuvent apparaître en récompense et en boutique."
+}

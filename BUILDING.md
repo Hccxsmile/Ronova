@@ -25,3 +25,7 @@ dotnet run --project tests/Ronova.Core.Tests.csproj -c Release
 ```
 
 规则测试独立于游戏进程。完整资源包随 Steam 工坊版本提供。
+
+## 八语同步检查
+
+运行 `python -X utf8 scripts/Check-Localization.py`。变更文本后核对全部九个语言目录，再加 `--approve` 更新锁文件。西班牙西语使用 spa，拉美西语使用 esp。

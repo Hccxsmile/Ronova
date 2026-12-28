@@ -19,9 +19,11 @@ public static class RonovaLocalization
 
     public static string CharacterName => Language switch
     {
-        "eng" => "Ronova",
+        "eng" or "deu" or "fra" or "esp" or "spa" => "Ronova",
+        "rus" => "Ронова",
         "jpn" => "ロノヴァ",
         "kor" => "로나바",
-        _ => "若娜瓦"
+        "zhs" or "zht" => "若娜瓦",
+        _ => "Ronova"
     };
 }

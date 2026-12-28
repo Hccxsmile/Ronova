@@ -1,0 +1,14 @@
+{
+  "RONOVA-WEAR.title": "Usure",
+  "RONOVA-WEAR.description": "Par charge, la cible inflige 1 % de dégâts en moins et en subit 1 % de plus.\\nEffet plafonné à 50 % de base. Les charges excédentaires restent. L’Usure ne diminue pas.",
+  "RONOVA-TEMPORARY_DEATH.title": "Mort temporaire",
+  "RONOVA-TEMPORARY_DEATH.description": "Ignore Artéfact. La cible ne peut ni agir ni subir de dégâts. Les déclenchements sont suspendus. Armure, intention et durée des effets sont figées.",
+  "RONOVA-DEATH_CONTRACT.title": "Pacte de mort",
+  "RONOVA-DEATH_CONTRACT.description": "Piochez 1 carte.\nEn main en fin de tour, perdez 3 PV. Épuisez cette carte.",
+  "RONOVA-LIFE_CONTRACT.title": "Pacte de vie",
+  "RONOVA-LIFE_CONTRACT.description": "Récupérez 3 PV.",
+  "RONOVA-DEAD_DEBT.title": "Dette mortelle",
+  "RONOVA-DEAD_DEBT.description": "Au retour, subissez 10 dégâts par charge, puis retirez cet effet.",
+  "RONOVA-LEFTOVER_TRANSFER.title": "Héritage du déclin",
+  "RONOVA-LEFTOVER_TRANSFER.description": "À la mort d’un ennemi, la moitié de son Usure passe à l’ennemi vivant qui en a le plus."
+}

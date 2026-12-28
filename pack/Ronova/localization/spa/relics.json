@@ -1,0 +1,9 @@
+{
+  "SEA_GLASS.RONOVA-RONOVA_CHARACTER.title": "Cristal marino",
+  "RONOVA-DEFER_AUTHORITY.title": "Poder de la demora",
+  "RONOVA-DEFER_AUTHORITY.description": "Al inicio del combate, añade 1 [gold]Edicto de demora[/gold] a tu mano.\nAl morir un enemigo, la mitad de su Desgaste pasa al enemigo vivo con más Desgaste.",
+  "RONOVA-DEFER_AUTHORITY.flavor": "La muerte puede esperar, pero su precio sigue en pie.",
+  "RONOVA-DEFER_AUTHORITY_EDICT.title": "Poder de la muerte",
+  "RONOVA-DEFER_AUTHORITY_EDICT.description": "Al inicio del combate, añade 1 [gold]Edicto de demora[/gold] a tu mano.\nAl morir un enemigo, todo su Desgaste pasa al enemigo vivo con más Desgaste.\nPor cada enemigo que mates, añade 1 [gold]Morir de nuevo[/gold] con [gold]Etérea[/gold] a tu mano.",
+  "RONOVA-DEFER_AUTHORITY_EDICT.flavor": "La muerte puede esperar, pero su precio sigue en pie."
+}

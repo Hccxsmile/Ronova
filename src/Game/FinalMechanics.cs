@@ -418,12 +418,22 @@ public static class FinalMechanics
             RonovaPresentation.Emit("trigger_terms",p.Creature);
         }
     }
-    public static decimal ProtectDamage(Player p,decimal loss)
+    public static bool CanProtectDamage(Player p,decimal loss)
     {
         var s=State(p);
-        if(s.Protected&&loss>=p.Creature.CurrentHp&&p.Creature.CurrentHp>0)
-        {s.Protected=false;s.ProtectionPending=true;return CombatRules.SurviveDamage(p.Creature.CurrentHp,loss);}
-        return loss;
+        return s.Protected&&loss>=p.Creature.CurrentHp&&p.Creature.CurrentHp>0;
+    }
+    public static void CommitProtection(Player p)
+    {
+        var s=State(p);
+        if(!s.Protected)return;
+        s.Protected=false;s.ProtectionPending=true;
+    }
+    public static decimal ProtectDamage(Player p,decimal loss)
+    {
+        if(!CanProtectDamage(p,loss))return loss;
+        CommitProtection(p);
+        return CombatRules.SurviveDamage(p.Creature.CurrentHp,loss);
     }
     public static async Task FinishProtection(PlayerChoiceContext ctx,Player p)
     {

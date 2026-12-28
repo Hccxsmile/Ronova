@@ -11,7 +11,19 @@ public sealed class WearPaymentChoice() : CustomCardModel(0,CardType.Skill,CardR
     public int Payment {get;set;}
     public int EnemyIndex {get;set;}
     public LocString ChoicePrompt=>SelectionScreenPrompt;
-    public override string Title=>Enemy==null?RonovaLocalization.Language switch{"eng"=>"Choose Wear Payment","jpn"=>"磨耗を支払う対象を選ぶ","kor"=>"마모 지불 선택",_=>"选择磨损支付"}:RonovaLocalization.Language switch{"eng"=>$"{Enemy.Name} (from left: {EnemyIndex})","jpn"=>$"{Enemy.Name}（左から{EnemyIndex}番目）","kor"=>$"{Enemy.Name} (왼쪽에서 {EnemyIndex}번째)",_=>$"{Enemy.Name}（左起{EnemyIndex}）"};
+    public override string Title => Enemy == null
+        ? new LocString("cards", "RONOVA-WEAR_PAYMENT_CHOICE.title").GetRawText()
+        : RonovaLocalization.Language switch
+        {
+            "rus" => $"{Enemy.Name} (слева: {EnemyIndex})",
+            "esp" or "spa" => $"{Enemy.Name} (desde la izquierda: {EnemyIndex})",
+            "deu" => $"{Enemy.Name} (von links: {EnemyIndex})",
+            "fra" => $"{Enemy.Name} (depuis la gauche : {EnemyIndex})",
+            "jpn" => $"{Enemy.Name}（左から{EnemyIndex}番目）",
+            "kor" => $"{Enemy.Name} (왼쪽에서 {EnemyIndex}번째)",
+            "zhs" or "zht" => $"{Enemy.Name}（左起{EnemyIndex}）",
+            _ => $"{Enemy.Name} (from left: {EnemyIndex})"
+        };
     public override int MaxUpgradeLevel=>0;
     public override string PortraitPath=>"res://Ronova/images/card_portraits/SilenceRitual.png";
     public override string CustomPortraitPath=>"res://Ronova/images/card_portraits/big/SilenceRitual.png";

@@ -1,0 +1,9 @@
+{
+  "SEA_GLASS.RONOVA-RONOVA_CHARACTER.title": "Морское стекло",
+  "RONOVA-DEFER_AUTHORITY.title": "Власть отсрочки",
+  "RONOVA-DEFER_AUTHORITY.description": "В начале боя добавьте в руку 1 [gold]Указ об отсрочке[/gold].\nКогда враг умирает, половина его износа переходит к живому врагу с наибольшим износом.",
+  "RONOVA-DEFER_AUTHORITY.flavor": "Смерть можно отсрочить, но платить всё равно придётся.",
+  "RONOVA-DEFER_AUTHORITY_EDICT.title": "Власть смерти",
+  "RONOVA-DEFER_AUTHORITY_EDICT.description": "В начале боя добавьте в руку 1 [gold]Указ об отсрочке[/gold].\nКогда враг умирает, весь его износ переходит к живому врагу с наибольшим износом.\nЗа каждого убитого вами врага добавьте в руку 1 «[gold]Снова в могилу[/gold]» со свойством [gold]Эфирная[/gold].",
+  "RONOVA-DEFER_AUTHORITY_EDICT.flavor": "Смерть можно отсрочить, но платить всё равно придётся."
+}

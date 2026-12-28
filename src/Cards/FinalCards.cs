@@ -51,13 +51,17 @@ public sealed class SilenceRitual() : FinalCard(1,CardType.Skill,CardRarity.Unco
     protected override void OnUpgrade()=>Up("Cards",1);
 }
 [Pool(typeof(RonovaCardPool))]
-public sealed class SoulReturns() : FinalCard(2,CardType.Skill,CardRarity.Uncommon,TargetType.AnyEnemy,"冥府处刑","只能对有归来保护的敌人使用。\n造成{Damage:diff()}点伤害。")
+public sealed class SoulReturns() : FinalCard(2,CardType.Attack,CardRarity.Uncommon,TargetType.AnyEnemy,"冥府处刑","只能对有归来保护的敌人使用。\n造成{Damage:diff()}点伤害。")
 {
     protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> ExtraHoverTips=>base.ExtraHoverTips.Concat([MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromPower<ReturnProtectionPower>()]);
-    protected override IEnumerable<DynamicVar> CanonicalVars=>[new DamageVar(50,ValueProp.Unpowered)];
+    protected override IEnumerable<DynamicVar> CanonicalVars=>[new DamageVar(50,ValueProp.Move)];
     protected override bool ShouldGlowGoldInternal=>RonovaCardGlow.ReturnProtectedTargetAvailable(this);
 
-    protected override async Task OnPlay(PlayerChoiceContext ctx,CardPlay play){if(play.Target is {} target&&DeathMechanics.ReturnProtected(target))await GameApi.Damage(ctx,target,V("Damage"),ValueProp.Unpowered,Owner.Creature,this,null);}
+    protected override async Task OnPlay(PlayerChoiceContext ctx,CardPlay play)
+    {
+        if(play.Target is {} target&&DeathMechanics.ReturnProtected(target))
+            await DamageCmd.Attack(V("Damage")).FromRonovaCard(this,play).Targeting(target).Execute(ctx);
+    }
     protected override void OnUpgrade()=>AddKeyword(CardKeyword.Retain);
 }
 

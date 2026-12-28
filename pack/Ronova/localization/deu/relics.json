@@ -1,0 +1,9 @@
+{
+  "SEA_GLASS.RONOVA-RONOVA_CHARACTER.title": "Meerglas",
+  "RONOVA-DEFER_AUTHORITY.title": "Macht des Aufschubs",
+  "RONOVA-DEFER_AUTHORITY.description": "Nimm zu Kampfbeginn 1 [gold]Aufschuberlass[/gold] auf die Hand.\nStirbt ein Gegner, geht die Hälfte seines Verschleißes an den lebenden Gegner mit dem höchsten Verschleiß.",
+  "RONOVA-DEFER_AUTHORITY.flavor": "Der Tod lässt sich aufschieben, sein Preis bleibt.",
+  "RONOVA-DEFER_AUTHORITY_EDICT.title": "Macht des Todes",
+  "RONOVA-DEFER_AUTHORITY_EDICT.description": "Nimm zu Kampfbeginn 1 [gold]Aufschuberlass[/gold] auf die Hand.\nStirbt ein Gegner, geht sein gesamter Verschleiß an den lebenden Gegner mit dem höchsten Verschleiß.\nNimm für jeden von dir getöteten Gegner 1 [gold]Erneuter Tod[/gold] mit [gold]Flüchtig[/gold] auf die Hand.",
+  "RONOVA-DEFER_AUTHORITY_EDICT.flavor": "Der Tod lässt sich aufschieben, sein Preis bleibt."
+}
